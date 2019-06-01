@@ -30,6 +30,9 @@ Domain
     Digital Certificates
     Website Builder
 
-Hosting Precise, Feature of the Blog Hosting and Domain
-... More
-More Blog  
+Contact Us
+Plot No - 23, Sector - 18
+Gurgaon, Haryana
+India, Pin No - 122001
++91-8595104872
+hostingprecise@gmail.com 
